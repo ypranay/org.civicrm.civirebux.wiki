@@ -1,5 +1,5 @@
 **Usage**
 
-Please follow this screen clipping for the usage instructions: 
+Please follow the screen clipping video [here](https://vimeo.com/user53742933/civirebux) for the usage instructions. 
 
-<video src="https://player.vimeo.com/video/177771921" width="320" height="200" controls preload></video>
+You can also find the *how-to-use* instructions in the banner on top of the CiviREBUX home page.
