@@ -1,4 +1,4 @@
-<img src="https://s31.postimg.org/6ohlrzbsb/civirebux.png" width="400">
+![CiviREBUX](https://s31.postimg.org/6ohlrzbsb/civirebux.png)
 * [Home](https://github.com/ypranay/org.civicrm.civirebux/wiki/Home)
 * Features
 * Documentation
