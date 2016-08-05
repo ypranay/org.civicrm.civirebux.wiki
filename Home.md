@@ -12,4 +12,8 @@ If you are using CiviCRM software for handling your organizational needs for CRM
 > I would like to foremost extend my gratitude to **Google** for giving all the student developers like myself, a chance to participate in **Google Summer of Code 2016**. Next, I would like to thank **CiviCRM** for selecting me as a student developer and being an awesome host organization and ultimately my mentors for this project - **Brian Shaughnessy** and **Jaap Jansma**, for their constant support throughout the duration of the program, without whom this journey wouldn't have been possible in the first place.
 
 
+
+
+
+
 <img src="https://upload.wikimedia.org/wikipedia/commons/5/5a/Civicrm_Logo.png" width="300"><img src="http://blog.skylable.com/wp-content/uploads/2016/02/google-summer-code-blog-post.jpg" width="350">
