@@ -2,5 +2,6 @@
 * [Home](https://github.com/ypranay/org.civicrm.civirebux/wiki/Home)
 * [Installation](https://github.com/ypranay/org.civicrm.civirebux/wiki/Installation)
 * [Features](https://github.com/ypranay/org.civicrm.civirebux/wiki/Features)
+* [Usage](https://github.com/ypranay/org.civicrm.civirebux/wiki/Usage)
 * Documentation
 * Developer Info
