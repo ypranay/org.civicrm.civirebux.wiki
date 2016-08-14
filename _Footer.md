@@ -1,1 +1,1 @@
-**Developer:** Pranay Yadav, Department of Computer Science and Engineering, Indian Institute of Technology Kharagpur
+**Developer:** Pranay Yadav, Department of Computer Science and Engineering, IIT Kharagpur, India
