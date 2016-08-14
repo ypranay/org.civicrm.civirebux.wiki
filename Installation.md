@@ -1,6 +1,6 @@
 **Installation**
 
-CiviREBUX currently supports only Wordpress CMS.
+CiviREBUX supports all 3 - Wordpress, Drupal and Joomla CMS. The following instructions pertain to Wordpress and can be replaced by equivalent versions in Drupal or Joomla:
 
 - Locate the CiviCRM extensions directory of your Wordpress site. By default, it is set to `[CiviCRM.files]/ext`
 
