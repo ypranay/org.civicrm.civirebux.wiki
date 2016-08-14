@@ -3,7 +3,7 @@
 **REport BUilding module eXtension for CiviCRM**
 ----------------------
 
-**CiviREBUX** is an CiviCRM extension for drafting **custom Contribution** and **Membership** reports via a **drag-n-drop** interface. **CiviREBUX** combines powerful **visualization** and **transformation** techniques which gives the users the full capabilities of modern browsers and the freedom to design the right elements for their reports. **CiviREBUX** also supports **saving** and **loading** of report templates for later use. 
+**CiviREBUX** is an native CiviCRM extension for drafting **custom Contribution** and **Membership** reports via a **drag-n-drop** interface. **CiviREBUX** combines powerful **visualization** and **transformation** techniques which gives the users the full capabilities of modern browsers and the freedom to design the right elements for their reports. **CiviREBUX** also supports **saving** and **loading** of report templates for later use. Supports all the 3 CiviCRM-supported CMS - Wordpress, Drupal and Joomla.
 
 
 If you are using CiviCRM software for handling your organizational needs for CRM, CiviREBUX **integrates** seamlessly within your CiviCRM dashboard and goes live seconds after installing the extension. **CiviREBUX** is a mix of the most popular desktop-based spreadsheet software and fast browser applications - easily, _a spreadsheet software running on your browser_.
