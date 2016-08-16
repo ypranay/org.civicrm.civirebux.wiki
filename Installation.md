@@ -12,6 +12,7 @@ CiviREBUX supports all 3 - Wordpress, Drupal and Joomla CMS. The following instr
 - For CiviCRM >= 4.7
     -   From your CiviCRM dashboard, goto Administer -> System Settings -> Extensions 
 - Install CiviREBUX (org.civicrm.civirebux) from the list of available extensions.
+- CiviREBUX also requires a custom permission - *access CiviCRM Civirebux* , so you will need to apply that to your user role as well.
 
 Finally, this is how it should look like-
 
