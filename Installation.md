@@ -17,3 +17,5 @@ CiviREBUX supports all 3 - Wordpress, Drupal and Joomla CMS. The following instr
 Finally, this is how it should look like-
 
 ![](https://s31.postimg.org/epfly4417/ext.png)
+
+**CiviREBUX was developed and tested on CiviCRM 4.7 only. Please prefer to use CiviCRM 4.7 until it is declared production ready for other versions as well.** 
