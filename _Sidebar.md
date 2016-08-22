@@ -4,3 +4,4 @@
 * [Features](https://github.com/ypranay/org.civicrm.civirebux/wiki/Features)
 * [Usage](https://github.com/ypranay/org.civicrm.civirebux/wiki/Usage)
 * [Documentation](https://github.com/ypranay/org.civicrm.civirebux/wiki/Documentation)
+* [Future Work](https://github.com/ypranay/org.civicrm.civirebux/wiki/Future-Work)
