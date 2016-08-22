@@ -93,3 +93,8 @@ This function gets the current URL of the page and checks if it has a trailing i
 
 ---------------------------------------
 `xml/Menu/civirebux.xml` file contains the routes (URLs mapping to controllers). There is an item for every CRM-style URL containing the targeted className and functionName linked to that URL.
+
+----------------------------------------
+
+
+***Most of the Commits in the master branch are self-explanatory. Kindly reach out to me in case any explanation is necessary.***
